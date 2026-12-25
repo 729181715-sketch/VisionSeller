@@ -1,0 +1,22 @@
+# Default deny. Keep local credentials, captures and runtime output out of version control.
+*
+!/.gitignore
+!/README.md
+!/SECURITY.md
+!/Demo.cmd
+!/docs/
+!/docs/WORKBENCH.md
+!/Source/
+!/Source/*.cs
+!/Source/PddP014Capture.csproj
+**/bin/
+**/obj/
+*.local.cs
+*Secrets*.cs
+*.user
+.env*
+*.json
+*.log
+*.png
+*.onnx
+*.zip
